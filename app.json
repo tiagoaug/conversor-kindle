@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "ConversorKindle",
+    "name": "Conversor Kindle",
     "slug": "ConversorKindle",
+    "scheme": "conversorkindle",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,8 +11,9 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.conversorkindle.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0E2038",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +22,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-image",
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ]
+    ]
   }
 }
